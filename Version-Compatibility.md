@@ -1,10 +1,10 @@
-|Support \ Release Notes     | 2022.0 (Kilburn) | 2021.0 (Jubilee) | 2020.0 (ilford) | Hoxton | Greenwich | Finchley | Edgware |
-| --- | ---------------- | ---------------- | --------------- | ------ | --------- | -------- | ------- |
-[spring-boot](https://spring.io/projects/spring-boot#support) | 3.1.x/3.0.x | 2.7.x/2.6.x | 2.5.x/2.4.x | 2.3.x/2.2.x | 2.1.x | 2.0.x | 1.5.x |
+|Support \ Release Notes     | *2024.0 (Moorgate)* | 2023.0 (Leyton) | 2022.0 (Kilburn) | 2021.0 (Jubilee) | 2020.0 (ilford) | Hoxton | Greenwich | Finchley | Edgware |
+| --- | ------------------- | ----------------| ---------------- | ---------------- | --------------- | ------ | --------- | -------- | ------- |
+[spring-boot](https://spring.io/projects/spring-boot#support) | _3.4.x_ | 3.3.x/3.2.x | 3.1.x/3.0.x | 2.7.x/2.6.x | 2.5.x/2.4.x | 2.3.x/2.2.x | 2.1.x | 2.0.x | 1.5.x |
  |  |  |  |  |  |  |  |
-[spring-cloud-bus](https://spring.io/projects/spring-cloud-bus#support) | 4.0.x | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.3.x |
-[spring-cloud-circuitbreaker](https://spring.io/projects/spring-cloud-circuitbreaker#support) | 3.0.x  | 2.1.x | 2.0.x | 1.0.x | - | - | - |
-[spring-cloud-cli](https://spring.io/projects/spring-cloud-cli#support) | - | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.4.x |
+[spring-cloud-bus](https://spring.io/projects/spring-cloud-bus#support) | _4.2.x_ | 4.1.x | 4.0.x | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.3.x |
+[spring-cloud-circuitbreaker](https://spring.io/projects/spring-cloud-circuitbreaker#support) | _3.2.x_ | 3.1.x | 3.0.x  | 2.1.x | 2.0.x | 1.0.x | - | - | - |
+[spring-cloud-cli](https://spring.io/projects/spring-cloud-cli#support) | - | - | - | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.4.x |
 [spring-cloud-cloudfoundry](https://spring.io/projects/spring-cloud-cloudfoundry#support) | - | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.1.x |
 [spring-cloud-commons](https://spring.io/projects/spring-cloud-commons#support) | 4.0.x  | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.3.x |
 [spring-cloud-config](https://spring.io/projects/spring-cloud-config#support) | 4.0.x  | 3.1.x | 3.0.x | 2.2.x | 2.1.x | 2.0.x | 1.4.x |
